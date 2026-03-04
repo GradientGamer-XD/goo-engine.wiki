@@ -80,7 +80,7 @@ replace `<blender version>` with one of the availabe release
 
 Next, Clone blender and match the blender version to the Goo engine version
 
-```git clone https://projects.blender.org/blender/blender -b blender-v<blender version>-release```
+```GIT_LFS_SKIP_SMUDGE=0 git clone https://projects.blender.org/blender/blender -b blender-v<blender version>-release```
 
 cd into the **Blender** repo
 
@@ -94,7 +94,7 @@ remove ```linux_x64```
 
 set directory to the ```./lib``` folder
 
-run ```git clone https://projects.blender.org/blender/lib-linux_x64 -b blender-v<blender version>-release```
+run ```GIT_LFS_SKIP_SMUDGE=0 git clone https://projects.blender.org/blender/lib-linux_x64 -b blender-v<blender version>-release```
 
 Cd into the ```goo-engine``` repo
 
