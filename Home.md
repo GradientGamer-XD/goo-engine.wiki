@@ -1,1 +1,2 @@
-Welcome to the goo-engine wiki!
+Welcome
+To get started, go to the Get Started page
