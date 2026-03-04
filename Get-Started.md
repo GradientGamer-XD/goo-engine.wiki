@@ -95,6 +95,7 @@ remove ```linux_x64```
 set directory to the ```./lib``` folder
 
 run ```GIT_LFS_SKIP_SMUDGE=0 git clone https://projects.blender.org/blender/lib-linux_x64 -b blender-v<blender version>-release```
+rename ```lib-linux_x64``` to ```linux_x64```
 
 Cd into the ```goo-engine``` repo
 
