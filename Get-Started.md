@@ -86,7 +86,7 @@ Next, Clone blender and match the blender version to the Goo engine version
 
 cd into the **Blender** repo
 
-run ```py ./build_files/build_enviornment/install_linux_packages.py```
+run ```py ./build_files/build_environment/install_linux_packages.py```
 
 run ```make update```
 
