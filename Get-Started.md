@@ -103,7 +103,7 @@ copy the ```linux_x64``` folder from your blender ```lib``` folder into the goo-
 
 
 
-
+## Compile
 delete ```release/datafiles``` folder and replace it with the blender one.
 
 *KEEP THE SPLASH IMAGE FILE BEFORE DELETING*
