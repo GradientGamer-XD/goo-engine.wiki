@@ -57,6 +57,8 @@ Installed binaries will be found in a folder similar to ```build_windows_x64_vc1
 
 Building on Linux is a bit different.
 
+Its best to have the shell enviornment elevated ```sudo su``` This however will lock any directories created, to modify them, your file manager must elevated or use commands in the shell
+
 First, create a fresh directory ```mkdir Goo-Build``` and then ```cd Goo-Build```
 
 Then run ```export GIT_LFS_SKIP_SMUDGE=1```
@@ -84,7 +86,9 @@ Next, Clone blender and match the blender version to the Goo engine version
 
 cd into the **Blender** repo
 
-run ```sudo make update```
+run ```py ./build_files/build_enviornment/install_linux_packages.py```
+
+run ```make update```
 
 after so
 
